@@ -25,7 +25,7 @@ Aim for 2-3 hours with 40-80 cards and a person who only picks. That target is n
 Check these and say plainly what is missing, rather than working around it silently.
 - **Run from a work folder**, not the skill folder: `python3 <skill>/scripts/stitch.py cards.json video.mp4`. Paths in the json are relative to it.
 - **Clips:** `yt-dlp` if installed, else the person sends files or links. `ffmpeg -i clip.mp4 -vf "fps=1,scale=320:-1,tile=5x5" sheet_%d.png` shows what is in one; `-af silencedetect=n=-30dB:d=0.3` finds pauses.
-- **Music and stings:** none ship with the skill. Ask for tracks. No track, no bed.
+- **Music and stings:** `python3 <skill>/scripts/sounds.py sounds` makes four plain stings (boom, ding, whoosh, wrong). No songs ship with the skill; `references/tracks.md` links a starting pack. Find which tracks and meme sounds this person likes (`references/ball-knowledge.md`, section 3), then ask them for the files. No track, no bed.
 - **Screenshots:** the export holds pictures, not screenshots of messages. Ask the person to screenshot the messages your best cards need. A card drawn from a real message must quote it exactly and must not imitate the chat app.
 - **Ears:** if no available model can listen to audio, you cannot judge sound. Say so and give the person the list of cards to hear.
 - **Text:** captions cannot show emoji. Hindi and other scripts work if a font for them is installed; look at a frame.

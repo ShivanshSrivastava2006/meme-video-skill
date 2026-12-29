@@ -22,11 +22,16 @@ taste profile; delete the raw export when it is built. Another person's likes ne
 5. Write `taste.md`: what recurs, 10 examples with links, what never appears, and the date.
 6. Test it: make A/B pairs from your guesses and see how often you predict their pick. Fix the profile where you miss.
 
-## 3. Current beats remembered
+## 3. Sounds
+From the same likes, list the tracks and meme sounds that come up again, with where each is heard and the date.
+Offer the top few for the bed and the stings. The person supplies or fetches the files for their own video; never add them to the skill
+or any public repository. Songs can get an upload muted or claimed.
+
+## 4. Current beats remembered
 Your own memory of memes is out of date. Use their likes first, then search for what the group's age is sharing this month,
 and date what you find. Sounds and templates from the profile are references: make something new with them.
 
-## 4. Choosing a reference for a moment
+## 5. Choosing a reference for a moment
 1. Start from the lore: what happened, in the group's own words.
 2. List several references that are the picture of it. The first one that comes to mind is usually the overused one.
 3. Known enough to recognise, not so common that it is cringe. An obscure one can stay if a real screenshot carries the context.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """usage: test.py  -> builds tiny clips in a temp folder and exercises stitch, check and ab."""
 import json, os, subprocess, sys, tempfile, threading, urllib.error, urllib.request, zipfile
-import ab, chats, check, review, stitch
+import ab, chats, check, review, sounds, stitch
 
 def code(url, data=None, kind="application/json"):
     try:
@@ -75,6 +75,10 @@ with tempfile.TemporaryDirectory() as d:
             pass
         else:
             raise AssertionError(f"must refuse {bad}")
+
+    for name in sounds.make(p("sfx")):
+        level = subprocess.run(["ffmpeg", "-hide_banner", "-i", p(f"sfx/{name}.wav"), "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr
+        assert -30 < float(level.split("max_volume:")[1].split()[0]) <= 0, name + " must be audible"
 
     r = review.serve(p("cards.json"), p("s.mp4"), p("verdicts.json"), 0)
     threading.Thread(target=r.serve_forever, daemon=True).start()

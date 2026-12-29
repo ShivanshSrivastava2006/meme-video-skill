@@ -21,7 +21,7 @@ It will ask who the video is for and show you pairs to choose between ("this one
 
 - ffmpeg (with drawtext) and Python 3.9 or newer
 - clips, either downloaded with yt-dlp or sent by you
-- your own music and sound effects, since none are included
+- music: none is included, since popular tracks belong to other people. There are [links to the ones we used](meme-video/references/tracks.md), and it can work out your own from your likes. Four simple sound effects are built in
 - ideally, a model that can watch and listen to video. Without one, you have to check the sound yourself
 
 ## Before you try it
